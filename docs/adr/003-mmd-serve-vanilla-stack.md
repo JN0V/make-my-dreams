@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-003: `mmd serve` — vanilla HTML/CSS/JS UI + SSE over WebSocket
 
 **Date**: 2026-05-17

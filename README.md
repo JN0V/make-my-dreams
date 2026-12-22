@@ -1,3 +1,7 @@
+<!-- workline
+sources: [install-mmd.sh, install.sh, bin/mmd.js, lib/documentalist/, docs/readme-usage.md]
+checked: 08e0c15
+-->
 # Make My Dreams (MMD)
 
 > An accessibility and orchestration layer for AI-driven development. From a 13-year-old kid to a 30-year veteran — same tool, adapted experience.

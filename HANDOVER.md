@@ -1,3 +1,7 @@
+<!-- workline
+sources: [package.json, MAKE_MY_DREAMS.md, docs/adr, lib/handover]
+checked: 3196a5e
+-->
 # Session handover
 
 > **Read this first** when picking up the project across a context switch (Cowork ↔ Claude Code, Sonnet ↔ Opus, fresh session, new collaborator). It transfers the **intent** (what's next + why), not just the **state** (state is in git).

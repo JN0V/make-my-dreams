@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-007: gStack effective via `mmd ship` subcommand + functional install + pillar audit
 
 Date: 2026-05-17

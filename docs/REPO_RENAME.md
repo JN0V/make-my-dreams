@@ -1,3 +1,7 @@
+<!-- workline
+sources: [bin/mmd.js, test/integration/]
+checked: f2d57b8
+-->
 # Repository rename procedure — `extend-bmad` → `make-my-dreams`
 
 > **STATUS (2026-05-17): Steps 1, 2, 3 are DONE.** Steps 4 (local folder rename) and 5 (verification) remain to be done by Sébastien at his convenience. The repo is fully renamed on GitHub, the description is set, the topics are set, and the local git remote points to the new URL.

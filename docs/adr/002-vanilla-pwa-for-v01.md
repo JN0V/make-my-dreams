@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-002: Vanilla HTML/CSS/JS for generated PWAs (v0.1 only)
 
 **Date**: 2026-05-16

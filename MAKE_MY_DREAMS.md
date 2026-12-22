@@ -1,3 +1,7 @@
+<!-- workline
+sources: [install-mmd.sh, docs/adr, lib/conductor]
+checked: f416f89
+-->
 # Make My Dreams — Scoping Document (v19)
 
 > **Objective**: enable any human — from a 13-year-old kid to a pro developer — to describe an application need in natural language and see a **MVP delivered quickly**, then enriched iteratively, by an autonomous AI. The tool must work equally well in **greenfield** and **brownfield** modes, and must itself stay up to date with the latest advances in the AI-dev ecosystem through an **automated watch**.

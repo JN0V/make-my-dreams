@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-004: FAST engine is a trimmed auto-dev, NOT a Ralph Loop
 
 **Date**: 2026-05-17

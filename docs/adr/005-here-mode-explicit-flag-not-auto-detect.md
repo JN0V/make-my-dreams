@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-005: `--here` mode is an explicit flag, not auto-detected
 
 **Date**: 2026-05-17

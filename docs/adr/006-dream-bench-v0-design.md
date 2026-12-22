@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-006: Dream-bench v0 — 5 dreams, sequential, deterministic report
 
 **Date**: 2026-05-17

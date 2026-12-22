@@ -1,3 +1,8 @@
+<!-- workline
+sources: [install-mmd.sh, docs/specs/SPEC_V02K.md]
+checked: 1d9d29d
+-->
+
 # Make My Dreams — Bootstrap Guide
 
 > Step-by-step commands to start the Make My Dreams project, **right here in this repo**. `extend-bmad` is the intellectual origin of MMD (the scoping document, the 12 versions of design rationale, `install-mmd.sh` which is the ancestor of MMD's Standard engine). It now becomes the MMD repo itself. Estimated time: ~1 day for v0.0 + 1–2 days for v0.1.

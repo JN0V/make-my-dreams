@@ -1,3 +1,7 @@
+<!-- workline
+sources: []
+-->
+
 ## Changelog
 
 One line per release, newest first, generated from each git tag's annotation by `mmdream document`. This is the *mechanical* release list; the narrative **History** above is the human-owned story of why each slice happened.

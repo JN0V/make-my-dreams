@@ -1,3 +1,7 @@
+<!-- workline
+sources: [MAKE_MY_DREAMS.md, lib/security/, lib/sealed-tests/, lib/conductor/, lib/documentalist/]
+checked: 68e8a98
+-->
 # Classic and emerging problems of AI-assisted development
 
 > Annex to the scoping document [MAKE_MY_DREAMS.md](./MAKE_MY_DREAMS.md). Reference document, consultable separately. Sources and documented techniques for each problem. List kept up to date by the auto-watch (§7 of the scoping doc) and the Documentalist.

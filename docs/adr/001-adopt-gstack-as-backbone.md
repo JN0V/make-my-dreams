@@ -1,3 +1,6 @@
+<!-- workline
+sources: []
+-->
 # ADR-001: Adopt gStack as the runtime backbone
 
 **Date**: 2026-05-16
